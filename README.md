@@ -1,2 +1,3 @@
-# ms-earning-streaming
-MS Earning Party - Live Streaming, Short Videos, Virtual Gifts and Social Media App
+# MS Earning Streaming
+
+MS Earning Streaming — live streaming, short videos, virtual gifts, and social media.
